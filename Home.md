@@ -12,7 +12,7 @@ Prizes:
 
 Deadlines:
 
-1. You must fork [this repo](https://github.com/EsriCanada/TechTrek_Idol_2016) and submit a pull request by **Oct. 31, 2015** with a ReadMe.md that has your team name and team members (this will help the Tech Trek planning committee figure out how much time to set aside at Nottawasaga for live sales pitches)
+1. You must fork [this repo](https://github.com/EsriCanada/TechTrek_Idol_2016) and submit a pull request by **Oct. 31, 2015** with a ReadMe.md that has your team name and team members - this will help the Tech Trek planning committee figure out how much time to set aside at Nottawasaga for live sales pitches (yup, it's gonna be a blast!)
 
 [Repo is here](https://github.com/EsriCanada/TechTrek_Idol_2016)
 
