@@ -10,6 +10,8 @@ The 2 prize categories will be:
 Prizes:
 * Each member of the 2 winning teams will receive 500 ducats.
 
+Deadlines:
+1. You must fork [This repo](https://github.com/EsriCanada/TechTrek_Idol_2016) and submit a pull request by **Oct. 31, 2015**
 
 [Repo is here](https://github.com/EsriCanada/TechTrek_Idol_2016)
 
