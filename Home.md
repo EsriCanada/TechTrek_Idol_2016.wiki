@@ -14,7 +14,7 @@ Deadlines:
 
 1. In order to enter the appathon, you must fork [this repo](https://github.com/EsriCanada/TechTrek_Idol_2016) and submit a pull request by **Oct. 31, 2015** with a ReadMe.md that has your team name and team members - this will help the Tech Trek planning committee figure out how much time to set aside at Nottawasaga for live sales pitches (yup, it's gonna be a blast!). 
 2. End-of-day **Sunday, May 29, 2016** final pull requests including 5 minute video need to be in. Agreed, this is quite a bit of runway but Team Reactor set the bar way high last year. Let's go above and  beyond.
-3. **Week of May 30, 2016** be prepared to deliver the pitch of your life to your colleagues!
+3. **Week of May 30, 2016** be prepared to deliver on stage the pitch of your life to your colleagues!
 
 
 [menglish@esri.ca](mailto:menglish@esri.ca)
