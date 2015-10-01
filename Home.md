@@ -11,7 +11,8 @@ Prizes:
 * Each member of the 2 winning teams will receive 500 ducats.
 
 Deadlines:
-1. You must fork [This repo](https://github.com/EsriCanada/TechTrek_Idol_2016) and submit a pull request by **Oct. 31, 2015**
+
+1. You must fork [this repo](https://github.com/EsriCanada/TechTrek_Idol_2016) and submit a pull request by **Oct. 31, 2015** with a ReadMe.md that has your team name and team members (this will help the Tech Trek planning committee figure out how much time to set aside at Nottawasaga for live sales pitches)
 
 [Repo is here](https://github.com/EsriCanada/TechTrek_Idol_2016)
 
