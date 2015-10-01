@@ -8,8 +8,9 @@ The 2 prize categories will be:
 2. **NEW!** Out-of-the-box with configuration (be creative)
 
 Rules:
-* Maximum 3 persons per times.
+* Maximum 3 persons per team.
 * Use some Esri technology.
+* Innovate.
 
 Prizes:
 * Each member of the 2 winning teams will receive 500 ducats.
