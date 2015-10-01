@@ -26,6 +26,6 @@ Deadlines:
 
 Important Notes:
 * If you need a webserver to deploy your app use [Azure](https://azure.microsoft.com/en-us/pricing/member-offers/msdn-benefits/) with your MSDN subscription. Jon U. put me on to this a while back: you get a whack of monthly credits and it's easy to setup.
-* If you forget how to fork and pull (on Github...) , there's instructions [here](https://github.com/EsriCanada/TechTrek_Idol_2014#instructions).
+* If you forget how to fork and pull (on Github...) , last year's instructions are [here](https://github.com/EsriCanada/TechTrek_Idol_2014#instructions).
 
 Don't hesitate to contact me [menglish@esri.ca](mailto:menglish@esri.ca?subject=Tech Trek Idol)
