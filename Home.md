@@ -7,7 +7,7 @@ The 2 prize categories will be:
 1. Custom (go nuts)
 2. **NEW!** Out-of-the-box with configuration (be creative)
 
-Prizes:
+Rules:
 * Maximum 3 persons per times.
 * Use some Esri technology.
 
