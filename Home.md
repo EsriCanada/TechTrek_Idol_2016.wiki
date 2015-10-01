@@ -4,5 +4,10 @@ We're calling it an "Appathon" this year cus we're giving you more time to build
 
 The 2 prize categories will be:
 
-1. Custom app
+1. Custom app (go nuts)
 2. **NEW!** Out-of-the-box with configuration
+
+Prizes:
+* Each member of the 2 winning teams will receive 500 ducats.
+
+[menglish@esri.ca](maito:menglish@esri.ca)
