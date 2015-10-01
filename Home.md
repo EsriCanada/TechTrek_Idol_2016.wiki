@@ -14,6 +14,9 @@ Rules:
 Prizes:
 * Each member of the 2 winning teams will receive 500 ducats.
 
+How do you win?:
+* Your colleagues will vote.
+
 Deadlines:
 
 1. In order to enter the appathon, you must fork [this repo](https://github.com/EsriCanada/TechTrek_Idol_2016) and submit a pull request by **Oct. 31, 2015** with a ReadMe.md that has your team name and team members - this will help the Tech Trek planning committee figure out how much time to set aside at Nottawasaga for live sales pitches (yup, it's gonna be a blast!). 
