@@ -4,16 +4,16 @@ We're calling it an "Appathon" this year cus we're giving you more time to build
 
 The 2 prize categories will be:
 
-1. Custom app (go nuts)
-2. **NEW!** Out-of-the-box with configuration
+1. Custom (go nuts)
+2. **NEW!** Out-of-the-box with configuration (be creative)
 
 Prizes:
 * Each member of the 2 winning teams will receive 500 ducats.
 
 Deadlines:
 
-1. You must fork [this repo](https://github.com/EsriCanada/TechTrek_Idol_2016) and submit a pull request by **Oct. 31, 2015** with a ReadMe.md that has your team name and team members - this will help the Tech Trek planning committee figure out how much time to set aside at Nottawasaga for live sales pitches (yup, it's gonna be a blast!)
-2. End-of-day **Sunday, May 29, 2016** final pull requests including 5 minute video. Agreed, this is quite a bit of runway but Team Reactor set the bar way high last year! 
-[Repo is here](https://github.com/EsriCanada/TechTrek_Idol_2016)
+1. In order to enter the appathon, you must fork [this repo](https://github.com/EsriCanada/TechTrek_Idol_2016) and submit a pull request by **Oct. 31, 2015** with a ReadMe.md that has your team name and team members - this will help the Tech Trek planning committee figure out how much time to set aside at Nottawasaga for live sales pitches (yup, it's gonna be a blast!). 
+2. End-of-day **Sunday, May 29, 2016** final pull requests including 5 minute video. Agreed, this is quite a bit of runway but Team Reactor set the bar way high last year. Let's go above and  beyond.
+
 
 [menglish@esri.ca](mailto:menglish@esri.ca)
