@@ -1,4 +1,4 @@
-## Welcome to this year's TechTrek Idol Appathon wiki!
+## Welcome to this year's Tech Trek Idol Appathon wiki!
 
 We're calling it an "Appathon" this year cus we're giving you more time to build your killer app, plus we're including a new prize category!
 
