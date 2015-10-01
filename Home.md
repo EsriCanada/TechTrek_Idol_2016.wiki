@@ -10,4 +10,7 @@ The 2 prize categories will be:
 Prizes:
 * Each member of the 2 winning teams will receive 500 ducats.
 
+
+[Repo is here](https://github.com/EsriCanada/TechTrek_Idol_2016)
+
 [menglish@esri.ca](mailto:menglish@esri.ca)
