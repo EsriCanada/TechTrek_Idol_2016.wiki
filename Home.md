@@ -10,4 +10,4 @@ The 2 prize categories will be:
 Prizes:
 * Each member of the 2 winning teams will receive 500 ducats.
 
-[menglish@esri.ca](maito:menglish@esri.ca)
+[menglish@esri.ca](mailto:menglish@esri.ca)
