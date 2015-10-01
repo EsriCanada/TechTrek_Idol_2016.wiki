@@ -16,5 +16,6 @@ Deadlines:
 2. End-of-day **Sunday, May 29, 2016** final pull requests including 5 minute video need to be in. Agreed, this is quite a bit of runway but Team Reactor set the bar way high last year. Let's go above and  beyond.
 3. **Week of May 30, 2016** be prepared to deliver on stage the pitch of your life to your colleagues!
 
-
+Important Notes:
+* If you need a webserver to deploy your app use [Azure](https://azure.microsoft.com/en-us/pricing/member-offers/msdn-benefits/) with your MSDN subscription
 [menglish@esri.ca](mailto:menglish@esri.ca)
