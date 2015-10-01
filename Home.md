@@ -8,6 +8,10 @@ The 2 prize categories will be:
 2. **NEW!** Out-of-the-box with configuration (be creative)
 
 Prizes:
+* Maximum 3 persons per times.
+* Use some Esri technology.
+
+Prizes:
 * Each member of the 2 winning teams will receive 500 ducats.
 
 Deadlines:
