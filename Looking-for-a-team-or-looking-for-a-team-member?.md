@@ -1,1 +1,1 @@
-Hey, if you're looking to get on a team or your team needs another member eamil me and I'll get ya connected [menglish@esri.ca](mailto:menglish@esri.ca?subject=Tech Trek Idol Team)
+Hey, if you're looking to get on a team or your team needs another member don't be shy, email me and I'll get ya connected [menglish@esri.ca](mailto:menglish@esri.ca?subject=Tech Trek Idol Team)
