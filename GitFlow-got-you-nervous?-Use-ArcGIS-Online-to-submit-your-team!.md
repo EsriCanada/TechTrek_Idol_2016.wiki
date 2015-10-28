@@ -1,1 +1,1 @@
-We're making it super easy to submit a team [ArcGIS Online Flow](https://github.com/EsriCanada/TechTrek_Idol_2016/tree/master/ArcGISOnline_Teams)
+We're making it super easy to submit a team using [ArcGIS Online](https://github.com/EsriCanada/TechTrek_Idol_2016/tree/master/ArcGISOnline_Teams)
